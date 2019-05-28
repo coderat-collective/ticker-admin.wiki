@@ -2,6 +2,7 @@
 * Ask for better comments and create a pull request containing comment ideas
 * TickerView: When and why should we use underscore before funcName
 * HotReloading wont always work
+* Sometimes we have to open the page in a new tab, maybe because of old cache data of tab
 
 ### Ticker-Admin
 * Npm vulnerabilities 
