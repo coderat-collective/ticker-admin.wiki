@@ -8,5 +8,7 @@
 * Npm vulnerabilities 
 * How to create multiple ticker on localhost
 
+* Check if backend is offline missing
+
 ## Ticker-FrontEnd
 * Model initialization: undefined
