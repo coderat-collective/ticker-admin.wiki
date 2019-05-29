@@ -9,6 +9,7 @@
 * How to create multiple ticker on localhost
 
 * Check if backend is offline missing
+* If the env var is not set you get only 'wrong credentials' error instead of 'Backend not avaible'
 
 ## Ticker-FrontEnd
 * Model initialization: undefined
