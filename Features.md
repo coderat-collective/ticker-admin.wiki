@@ -1,4 +1,4 @@
-* Save zoom level selected from user at geoInformation creation
+* Save zoom level via bounding box selected from admin at geoInformation creation
 * Icon for map instead of switch
 * Add import for actionskarten seite
   * add layer support
