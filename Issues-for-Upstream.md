@@ -11,5 +11,7 @@
 * Check if backend is offline missing
 * If the env var is not set you get only 'wrong credentials' error instead of 'Backend not avaible'
 
+* May we have destroyed the sidebar. lets check the scrolling issue with master
+
 ## Ticker-FrontEnd
 * Model initialization: undefined
