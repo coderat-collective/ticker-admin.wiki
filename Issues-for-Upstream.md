@@ -13,5 +13,7 @@
 
 * May we have destroyed the sidebar. lets check the scrolling issue with master
 
+* Only zoom in map with scrollwhel if the map is selected
+
 ## Ticker-FrontEnd
 * Model initialization: undefined
